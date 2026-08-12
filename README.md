@@ -1,7 +1,12 @@
 ### MATLAB
 #### Capitulo 1
 01) Introdução e testes
+
 #### Capitulo 2
 01) matrizes
 02) variaveis
 03) teste1
+04) Matrizes Multidimensionais
+
+#### Capitulo 3
+01) Tipos de Variaveis (string, char, logical, double)
