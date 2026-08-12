@@ -10,3 +10,4 @@
 
 #### Capitulo 3
 01) Tipos de Variaveis (string, char, logical, double)
+02) Criando e acessando vetores e matrizes
