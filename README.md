@@ -12,3 +12,5 @@
 01) Tipos de Variaveis (string, char, logical, double)
 02) Criando e acessando vetores e matrizes
 03) Operador de dois pontos (colon operator)
+04) Criando programa no script
+05) exercicios
