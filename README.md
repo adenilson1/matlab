@@ -14,3 +14,6 @@
 03) Operador de dois pontos (colon operator)
 04) Criando programa no script
 05) exercicios
+
+#### Capitulo 4
+01) Matemática Básica
