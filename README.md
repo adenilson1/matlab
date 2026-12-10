@@ -17,3 +17,4 @@
 
 #### Capitulo 4
 01) Matemática Básica
+02) Funções Trigonométricas
